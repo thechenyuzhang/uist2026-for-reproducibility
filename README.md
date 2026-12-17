@@ -1,9 +1,13 @@
-# UIST 2026 · Reproducibility materials
+# Reproducibility materials · Release status
 
-This is a placeholder for a reproducibility package. The default branch contains no paper, study assets, source code, participant data or reported measurements. The repository name alone does not establish a publication or review outcome.
+**No research package is available in this repository yet.** The project name identifies an intended venue. No paper, review outcome or experimental result can be inferred from this page.
 
-## What a reader would need to reproduce a result
+## What would let another researcher check a figure?
 
-Start with one figure or table and identify the exact inputs that can be shared, the versioned analysis and the expected output. For a user study, specify the unit of analysis, exclusion rules and aggregation steps. A small synthetic example can demonstrate the pipeline when release of the underlying observations is restricted.
+| Needed for review | Current availability |
+| --- | --- |
+| Figure and underlying claim | Not released |
+| Shareable inputs and analysis code | Not released |
+| Expected output and tolerance | Not released |
 
-A future release should distinguish artifacts that verify a calculation from materials that enable a new study. There is currently no experiment to run here.
+A useful first release would connect one row of a published table to the inputs, exclusions and calculation that produced it. Where access restrictions apply, a small synthetic example could show how the calculation works. It would still leave the empirical finding to be verified with the original data.
